@@ -1,0 +1,1 @@
+C:\Users\user\Documents\deepseek-harness\default-workspace\.dsh-switchman\voice\.venv\Scripts\python.exe
